@@ -1,3 +1,5 @@
+[中文文档](./README.md)
+
 # Smart Watch Heart Rate Monitor
 
 A heart rate monitoring tool for smart watches, built with PyQt6 and Bleak.

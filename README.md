@@ -1,3 +1,5 @@
+[English](./README_EN.md)
+
 # 智能手表心率监测
 
 基于 PyQt6 和 Bleak 的智能手表心率监测工具。
